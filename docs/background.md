@@ -25,16 +25,12 @@ Hardware platforms
 
 PACT / Bebras Task adaptation & CT categories
 
-Following PACT resource design principles (Maynooth University, 2025; Martin, 2026), existing unplugged puzzles are adapted around core CT dimensions while matching each activity to the appropriate robot:
+Following PACT resource design principles (Maynooth University, 2025; Martin, 2026), existing unplugged puzzles are adapted into concise, ~10-minute activities around core CT dimensions while matching each task to Sphero indi or Sphero BOLT:
 
--Algorithms & sequencing: Ordering step by step tiles (indi) or movement blocks (BOLT) to follow constraints and reach a target (e.g Trail to the Pot of Gold).
-
--Pattern recognition & iteration: Identifying repeating path structures using repeating tile sequences (indi) or Loop blocks (BOLT) (e.g Elf Map).
-
--Abstraction: Filtering out unnecessary steps or tiles to focus purely on the essential route (e.g., Car trip or simplified route-optimisation challenges).
-
--Decomposition & data representation: Breaking multi-step tasks into smaller sub-problems or representing information using robot outputs such as BOLT's LED matrix (e.g Bunnies and Eggs).
-
+-Algorithms & sequencing: Ordering step by step tiles (indi) or movement blocks (BOLT) to follow rules and constraints while reaching a target (e.g., Trail to the Pot of Gold).
+-Abstraction & simplification: Filtering out unnecessary detours, turns, or steps to focus on the essential route or rule needed to reach a goal (e.g., The Elf's Shortest Route and Shortest Car Journey).
+-Pattern recognition & iteration: Identifying and tracing repeating cycles or movement patterns using tile sequences (indi) or loop structures (BOLT).
+-Decomposition & data representation: Breaking multi-step challenges into smaller sub-problems or representing information through physical layout choices and BOLT outputs such as its LED matrix.
 References
 
 Bers, M. U., González-González, C., & Armas-Torres, M. B. (2019). Coding as a playground: Promoting early childhood computational thinking on screen and off. Computers & Education, 138, 89-104.
