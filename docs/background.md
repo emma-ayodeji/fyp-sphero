@@ -24,11 +24,15 @@ Hardware platforms
 -Sphero BOLT: A programmable robotic sphere controlled via the Sphero Edu application on tablets or computers. Beginners program BOLT using a visual drag and drop block-coding interface (similar to Scratch), with support for text-based JavaScript and Python for older learners. BOLT also includes a programmable 8x8 LED matrix, ambient light sensor, infrared communication, accelerometer, and gyroscope, enabling visual feedback and sensor driven activities. Technical and interface research on Sphero BOLT has been initiated, with hands-on testing and task prototyping scheduled for the next development stage.
 
 PACT / Bebras Task adaptation & CT categories
+
 Following PACT resource design principles (Maynooth University, 2025; Martin, 2026), existing unplugged puzzles are adapted around core CT dimensions while matching each activity to the appropriate robot:
 
 -Algorithms & sequencing: Ordering step by step tiles (indi) or movement blocks (BOLT) to follow constraints and reach a target (e.g Trail to the Pot of Gold).
+
 -Pattern recognition & iteration: Identifying repeating path structures using repeating tile sequences (indi) or Loop blocks (BOLT) (e.g Elf Map).
+
 -Abstraction: Filtering out unnecessary steps or tiles to focus purely on the essential route (e.g., Car trip or simplified route-optimisation challenges).
+
 -Decomposition & data representation: Breaking multi-step tasks into smaller sub-problems or representing information using robot outputs such as BOLT's LED matrix (e.g Bunnies and Eggs).
 
 References
