@@ -1,20 +1,23 @@
 
+Project timeline & milestones
 
-key milestones:
-Week 4 (Oct 2026): Set up repository and committed initial chapter 2 background section (completed).
-Week 5 (Nov 2026): Select candidate PACT tasks and configure initial physical test setups (in progress).
-Nov 13, 2026: Science Night live demonstration & gathering early pilot observation notes (upcoming).
-Week 10 (Dec 2026): Intermediate progress review with supervisor.
-Weeks 14-18 (Jan-Feb 2027): Conduct main participant trials comparing Indi vs. BOLT tasks.
-Weeks 19-22 (Mar-Apr 2027): Process workload scores (NASA-TLX), finalize analysis, and complete thesis writing.
+October – November 2026 (Completed): Initialised Git repository (fyp-sphero), drafted background literature review, investigated
+Sphero indi and BOLT capabilities, shortlisted PACT/Bebras tasks, and ran hands-on live pilot demonstrations with already existing Sphero indi exercises at Science Night (November 13, 2026).
 
-sem 1
-Weeks 1-4: Literature review (Cognitive Load Theory, Constructionism), PACT task background, and GitLab repository initialization.
-Weeks 5-6: Adaptation of PACT computational thinking tasks into Sphero Indi (screenless) and Sphero BOLT (screen based) physical path scenarios.
-Nov 13 (Science night): Live demonstration event, gather initial observational logs and pilot feedback on interaction styles.
-Weeks 7-11: Refinement of NASA-TLX workload survey instruments based on pilot feedback; complete draft of methodology chapter.
+December 2026: Hold supervisor progress review to confirm the target number of lessons (4–6) and evaluation approach; begin hands-on
+testing and prototyping with Sphero BOLT; refine existing indi activities based on Science Night observations (rule clarity and pre-made
+templates) and draft initial ~10-minute lesson outlines.
 
-sem 2
-Weeks 12-16: Formal empirical trials; record task completion times, debugging error counts, and post task NASA-TLX workload scores.
-Weeks 17-19: Quantitative data processing using Jupyter notebooks (frequency analysis, workload score comparisons) and qualitative thematic analysis.
-Weeks 20-24: Thesis writing, draft revisions with supervisor, final repository cleanup, and project submission.
+January 2027: Complete full lesson plans (learning objectives, equipment/setup, step-by-step instructions, indi/BOLT adaptations,
+extensions, and quick checks for understanding) and begin Friday Transition Year (TY) student feedback sessions at Maynooth University
+(scheduled across Fridays from Jan 8 onwards) to evaluate clarity, pacing, and BOLT activities.
+
+February 2027: Continue Friday TY feedback sessions; deliver classroom pilot sessions at the interested primary school (subject to
+supervisor and school coordination) to test ~10-minute pacing, setup/reset speed, and beginner comprehension in a real classroom setting.
+
+March 2027: Conclude final TY evaluation slots (up to Mar 12), refine lesson plans and teacher/demonstrator guides based on classroom
+and TY feedback, and explore any agreed optional extensions (such as secondary level Python/JavaScript BOLT variations or hardware
+recommendations for PACT).
+
+March - April 2027: Analyse qualitative observations and feedback, finalise the thesis and printable PACT lesson pack, clean up the
+Git repository, and submit final deliverables.
