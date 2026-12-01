@@ -4,9 +4,7 @@ Project timeline & milestones
 October – November 2026 (Completed): Initialised Git repository (fyp-sphero), drafted background literature review, investigated
 Sphero indi and BOLT capabilities, shortlisted PACT/Bebras tasks, and ran hands-on live pilot demonstrations with already existing Sphero indi exercises at Science Night (November 13, 2026).
 
-December 2026: Hold supervisor progress review to confirm the target number of lessons (4–6) and evaluation approach; begin hands-on
-testing and prototyping with Sphero BOLT; refine existing indi activities based on Science Night observations (rule clarity and pre-made
-templates) and draft initial ~10-minute lesson outlines.
+December 2026: Hold supervisor progress review to finalise the 8-lesson curriculum map (or sign off on the 8 selected PACT tasks) and evaluation approach; begin hands-on testing and prototyping with Sphero BOLT; refine existing indi activities based on Science Night observations (rule clarity and pre-made templates) and draft initial 10-minute lesson outlines.
 
 January 2027: Complete full lesson plans (learning objectives, equipment/setup, step-by-step instructions, indi/BOLT adaptations,
 extensions, and quick checks for understanding) and begin Friday Transition Year (TY) student feedback sessions at Maynooth University
