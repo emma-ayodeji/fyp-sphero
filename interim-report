@@ -1,20 +1,173 @@
-1) Project objectives
+Student Name: Emmanuella Ayodeji
 
-The primary objective of this project is to conduct a direct empirical comparison between screenless physical robotics (using Sphero Indi)
-and screen-based block coding environments (using Sphero BOLT) to evaluate their respective impacts on cognitive load and Computational 
-Thinking (CT) acquisition in primary education.
+Supervisor: Dr Rosemary Monahan
 
-Introduction to programming frequently presents high cognitive hurdles for novices due to working memory limitations. By grounding abstract 
-computational concepts in physical, spatial objects ("objects to think with"), screenless robotics aims to eliminate screen induced split
-attention friction. This project seeks to answer the core question: Does screenless physical interaction reduce extraneous cognitive load 
-compared to screen-based block coding while maintaining or improving task performance and engagement?
+Project Title: Computer Science Education - Lessons and Demos Using Sphero Robots
+FYP Interim Report 2026-2027 Department of Computer Science
 
-Key deliverables & artifacts
+Student Number: 23710711 
 
-Adapted PACT challenge tasks: A standardized suite of task scenarios based on Maynooth University’s PACT initiative, covering abstraction,
-algorithmic execution, decomposition, and pattern recognition.
-Empirical testing framework: A data collection protocol incorporating stopwatch timer tracking, trial error logs, an adapted NASA-TLX 
-cognitive workload instrument, and pre/post-task observational logs.
-Comparative data analysis & evaluation report: Quantitative and qualitative findings comparing task completion speed, error frequencies,
-and subjective cognitive workload across both modalities.
+ECTS Credits: 15 ECTS
 
+1. Project Objectives
+The objective of this project is to explore the hardware and software capabilities of the Sphero indi and Sphero BOLT educational
+robots funded by Science Foundation Ireland (SFI) / Research Ireland for Maynooth University's PACT (Programming and Advanced 
+Computational Thinking) team, and to design a suite of short, beginner-friendly lessons and outreach demonstrations.
+Designed for learners with zero prior programming experience, each activity is structured to last approximately 10 minutes and 
+focuses on a single Computational Thinking (CT) concept (such as sequencing, algorithms, abstraction, pattern recognition, or iteration).
+
+
+Each lesson is built for dual-purpose deployment:
+
+• Primary school classrooms: Practical, structured activities that teachers can run with minimal setup.
+
+• Public outreach events: Engaging, drop-in demonstrations for Open Days, Science Week, and Science Night.
+
+Knowledge Gained So Far
+
+Through foundational literature review, technical evaluation of both robots' capabilities, and live pilot observations using
+Sphero indi at Science Night, insight has been gained into how beginners interact with physical colour tiles in live settings,
+how Sphero indi's screen-free tile mechanics compare with Sphero BOLT's block-based coding interface and hardware features, and
+how clear rule framing and pre-prepared visual aids support fast-paced sessions.
+
+Expected Deliverables & Artifacts
+
+A Suite of 8 Adapted 10-Minute Lesson Plans: Translating existing PACT and Bebras computational thinking exercises into practical
+challenges using Sphero
+1000-word limit (not including Appendices), A4, 12-point single spaced Times/Arial font (or equivalent). 
+ 
+ FYP Interim Report 2026-2027 Department of Computer Science
+indi (screen-free colour tiles and props) and Sphero BOLT (block-based coding, LED matrix, and sensors), matched to each robot's strengths.
+Facilitator & setup guides: Quick-start instructions, floor grid/poster templates, and reset checklists so teachers and outreach
+demonstrators can run activities smoothly within tight timeframes.
+Pilot feedback & evaluation summary: Qualitative observations and usability feedback gathered from outreach events (Science Night),
+visiting Transition Year (TY) student sessions, and a planned primary school classroom visit.
+Optional secondary extensions (subject to supervisor agreement & time): Potential extensions adapting Sphero BOLT activities to more
+advanced secondary school topics or additional supported languages (such as Python), or evaluating complementary educational robots 
+for PACT.
+2. Description of Work Completed
+During semester 1 (October-November 2026), foundational literature on Computational Thinking, Cognitive Load Theory, Constructionism,
+and prior Maynooth University robotics research was reviewed. The capabilities and programming interfaces of Sphero indi and Sphero BOLT
+were investigated through technical documentation, and candidate PACT/Bebras exercises were shortlisted for adaptation. Hands-on testing 
+was initiated with Sphero indi, including live pilot demonstrations using existing Sphero indi exercises at Science Night
+(November 13, 2026) to observe learner interaction, identify rule explanation improvements, and establish outreach connections, 
+resulting in an invitation from a primary school teacher to pilot activities in her classroom in February 2027. Hands-on testing and 
+task prototyping with Sphero BOLT remain scheduled for the next phase of development.
+
+
+2.1 Evidence of Work Completed
+
+To date, the following research, technical investigation, and practical pilot milestones have been completed:
+Repository & literature foundation (October 2026): The project Git repository (fyp-sphero) was initialised, and the background
+literature review covering 1000-word limit (not including Appendices), A4, 12-point single spaced Times/Arial font (or equivalent).
+ 
+ 
+Computational Thinking, Constructionism, Cognitive Load Theory, and PACT/Bebras frameworks was drafted.
+Robot & PACT/Bebras task exploration (October-November 2026): Initial capability and interface research was carried out for both Sphero 
+indi (underbody optical colour sensor and physical colour tiles) and Sphero BOLT (Sphero Edu visual block coding, 8x8 LED matrix, and
+sensors). Hands-on familiarisation and learner pilot testing were completed on Sphero indi, while initial hands-on testing on Sphero BOLT
+was carried out independently, with learner testing scheduled for the January 2027 sessions. Existing PACT and Bebras resources were 
+reviewed, resulting in an initial shortlist of candidate exercises for adaptation (detailed in Appendix B).
+Algorithms (storyline sequence): The longest and most popular activity involved guiding the indi through a practical sequence (reaching 
+a fire extinguisher, extinguishing a fire, and returning to a purple goal tile). Children collaborated strongly in groups, 
+with peers naturally stepping in to suggest tile placements and engaging enthusiastically in iterative trial-and-error after completing
+each sub- step.
+Abstraction (fewer tiles / shorter route): Frequently chosen by younger children as a shorter alternative, this activity saw high overall
+enjoyment and active parent involvement. While most children grasped the concept, a small number of very young participants relied on 
+guesswork rather than logical planning.
+Future revisions will reframe the activity by providing Point A, Point B, and a limited set of turn tiles (rather than asking learners
+to remove tiles from an inefficient pre-built route) and clarifying upfront that the Sphero indi robot continues moving forward after
+scanning a green tile until it detects another colour tile, meaning tiles do not need to be placed immediately adjacent to one another.
+Pattern recognition (single group pilot): Evaluated in one group session (representing a small sample size), participants engaged well 
+and preferred arranging the tiles themselves rather than having the facilitator pre-build the track. Using a pre-made poster with the
+activity already laid out (provided by Hope Byle) significantly streamlined explanation and setup, confirming that pre- built visual
+templates are essential for fast-paced outreach settings, especially for longer or more complex activities.
+1000-word limit (not including Appendices), A4, 12-point single spaced Times/Arial font (or equivalent).
+ 
+ 
+
+Classroom pilot opportunity: Following the demonstration, a primary school teacher expressed interest in hosting a classroom session with these activities, provisionally targeted for February 2027.
+2.2 Literature Review
+This section details the pedagogical research and technical foundations supporting this project. Section 2.2.1 reviews published literature on Computational Thinking (CT) education, Cognitive Load Theory, Constructionism, and prior Maynooth University robotics work. Section 2.2.2 outlines the technical specifications of Sphero indi and Sphero BOLT alongside the adaptation framework for PACT
+and Bebras tasks.
+2.3 Use of GenAI and Tools
+Writing clarity and tone refinement (Gemini): Used to check grammar, improve conciseness, and maintain a consistent impersonal past-tense 
+style without first- person pronouns in Section 2.1. Synthesising pilot observations and concepts: Used to organise rough Science Night
+session notes into clear themes and test explanations of educational concepts before verifying details against primary sources and 
+hands-on robot testing. Checking headings and formatting: Used minimally to confirm section headings and formatting alignment, 
+with all changes verified manually.
+
+3. Future Work
+Following the supervisor progress review, work across late Semester 1 and Semester 2 will focus on hands-on Sphero BOLT prototyping,
+authoring the 8 lesson plans and facilitator guides, gathering learner feedback, and completing the final thesis:
+
+• December 2026: Complete supervisor review on the 8-lesson curriculum map and evaluation plan, begin BOLT testing/prototyping, 
+refine indi activities from Science Night feedback, and draft initial 10-minute lesson outlines.
+
+• January 2027: Complete full lesson plans and begin Friday Transition Year (TY) sessions (from Jan 8) to test clarity, pacing,
+and BOLT tasks.
+
+
+• February 2027: Continue TY sessions and run the primary school classroom pilot (subject to coordination).
+• March-April 2027: Conclude TY feedback (by Mar 12), refine guides and optional extensions, analyse feedback, clean up fyp-sphero,
+and submit final deliverables.
+
+Key challenges include fitting BOLT activities into ~10 minutes for beginners, managing wide age/ability ranges in drop-in
+outreach without cognitive overload, and keeping setup/reset times fast between sessions.
+
+
+References
+
+Bers, M. U., González-González, C., & Armas-Torres, M. B. (2019). Coding as a playground: Promoting early childhood computational
+thinking on screen and off. Computers & Education, 138, 89-104.
+Chandler, P., & Sweller, J. (1991). Cognitive load theory and the format of instruction. Cognition and Instruction, 8(4), 293-332.
+Ching, Y. H., & Hsu, Y. C. (2023). Robotics in computational thinking education for young learners: A review of empirical research.
+Computers & Education, 194, 104688.
+Kazimoglu, C., Kiernan, M., Bacon, L., & MacKinnon, L. (2012). Learning programming at the introductory level: An indicator-based
+approach to assessing computational thinking with video games. Computers & Education, 59(3), 980-999.
+Martin, J. (2026). Computer programming Education: Lesson plans and demos using Sphero Indi robots. 
+Available at: https://pact.cs.nuim.ie/
+Papert, S. (1980). Mindstorms: Children, Computers, and Powerful Ideas. Basic Books, Inc.
+Sphero. (2021). Sphero Indi Educator Guide Book. Sphero Inc. Available at: https://sphero.com/pages/sphero-indi
+Sweller, J. (1988). Cognitive load during problem solving: Effects on learning. Cognitive Science, 12(2), 257-285.
+Wing, J. M. (2006). Computational thinking. Communications of the ACM, 49(3), 33-35.
+
+
+Appendices
+
+Appendix A: GenAI prompts and responses log
+Tool: Gemini
+Prompt: "Organise rough Science Night pilot notes into key themes and check how cognitive load and constructionism concepts apply to 
+Sphero indi and BOLT activities."
+Response summary: Grouped observations around group collaboration, tile placement, and session pacing, and highlighted pedagogical 
+points to verify against primary sources and hands-on testing.
+
+Tool: Gemini
+Prompt: "Check heading numbering and formatting."
+Response summary: Confirmed section headings and formatting; verified manually.
+Tool: Gemini
+Prompt: "Trim the main report sections to stay within the 1,000-word limit while
+keeping key findings and required template headings intact."
+Response summary: Condensed wordy phrasing across Sections 1-3 and checked alignment with numbered template headings, references,
+and appendices.
+
+ 
+Appendix B: Shortlisted PACT / Bebras candidate tasks for adaptation
+
+Trail to the Pot of Gold (PACT St. Patrick's Day, Primary): Targets Algorithms & Sequencing. Planned Sphero indi adaptation:
+arrange physical colour tiles on an intersection grid so indi visits exactly 4 intersections before stopping at the goal.
+Planned Sphero BOLT adaptation: program Roll and Turn blocks in Sphero Edu to navigate a taped grid visiting 4 intersections.
+
+Elf Map (PACT Christmas, Primary): Targets Pattern Recognition & Path Tracing. Planned Sphero indi adaptation: reconstruct
+a missing middle map segment using colour tiles on a floor grid to connect start and finish routes. Planned Sphero BOLT adaptation: 
+identify the repeating turn/move pattern in the missing section and use a Loop block to traverse it.
+
+Bunnies and Eggs (PACT Easter, Primary/Secondary): Targets Abstraction & Representation. Planned Sphero indi adaptation: optional
+physical tile sequence encoding binary patterns (under evaluation). Planned Sphero BOLT adaptation: use BOLT's 8x8 LED matrix and 
+block coding to encode and decode 0s and 1s visually.
+
+Car Trip / Valentine's Map (PACT Summer / Valentine's, Primary): Targets Abstraction & Optimisation. Planned Sphero indi adaptation: 
+reach Point B from Point A using a strictly limited set of turn tiles (refined from Science Night feedback). Planned Sphero BOLT 
+adaptation: strip redundant movement blocks from a starter program so BOLT takes the shortest route.
+
+ 
